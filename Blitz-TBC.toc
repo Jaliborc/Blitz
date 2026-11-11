@@ -8,6 +8,6 @@
 ## OptionalDeps: Immersion
 ## SavedVariables: Blitz_Sets
 ## Interface: 20506
-## Version: 12.1.1
+## Version: 12.1.2
 
 addons\main\main.xml
